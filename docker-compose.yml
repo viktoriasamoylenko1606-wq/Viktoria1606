@@ -1,0 +1,14 @@
+services:
+  hotel-news-bot:
+    build: .
+    container_name: hotel-news-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config.yaml:/app/config.yaml:ro
+    # По умолчанию CMD = python main.py --scheduler
+    # Для однократного запуска:
+    #   docker compose run --rm hotel-news-bot python main.py

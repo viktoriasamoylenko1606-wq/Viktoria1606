@@ -1,0 +1,13 @@
+# Core
+requests>=2.31,<3
+feedparser>=6.0,<7
+beautifulsoup4>=4.12,<5
+python-dateutil>=2.8,<3
+PyYAML>=6.0,<7
+
+# Scheduler (опционально, для --scheduler)
+apscheduler>=3.10,<4
+
+# LLM-саммари (опционально, без них работает rule-based)
+# openai>=1.0
+# anthropic>=0.30
